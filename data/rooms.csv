@@ -1,0 +1,12 @@
+roomNumber,roomType,pricePerNight,available
+101,Standard Room,2000.0,false
+102,Standard Room,2000.0,false
+103,Standard Room,2200.0,true
+104,Standard Room,2200.0,true
+201,Deluxe Room,3500.0,true
+202,Deluxe Room,3500.0,true
+203,Deluxe Room,3800.0,true
+204,Deluxe Room,3800.0,true
+301,Suite Room,6000.0,true
+302,Suite Room,6500.0,true
+303,Suite Room,7000.0,true
